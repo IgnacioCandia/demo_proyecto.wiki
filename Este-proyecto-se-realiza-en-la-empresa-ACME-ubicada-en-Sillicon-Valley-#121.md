@@ -6,5 +6,5 @@
 2.0 Diseño del proyecto
      1. Diseño de la Base de Datos.
      2. Diseño de interfaces para la aplicación de escritorio.
-
-
+[Introduccion](https://github.com/IgnacioCandia/demo_proyecto/wiki/1.-Introducci%C3%B3n
+)
